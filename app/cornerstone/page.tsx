@@ -482,8 +482,7 @@ function CornerstoneFormContent() {
         )}
 
         {/* Footer info */}
-        <div className="mt-6 text-center text-xs text-gray-500 space-y-1">
-          <p>Eternal Light of God Christian Centre • Cornerstone Outreach 2026</p>
+        <div className="mt-6 text-center text-xs text-gray-500">
           <p>
             Dedicated group link:{' '}
             <code className="text-[#A2B87D] bg-black/40 px-1.5 py-0.5 rounded">
